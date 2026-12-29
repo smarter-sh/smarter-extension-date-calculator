@@ -6,7 +6,7 @@ from typing import Literal, Optional
 from dateutil import parser
 from pydantic import BaseModel, Field, JsonValue
 
-from smarter.apps.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
+from smarter.apps.backoffice.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
 
 Operation = Literal["difference", "add", "subtract", "oldest", "newest", "convert"]
 DateFormat = Literal["ISO", "US", "EU"]

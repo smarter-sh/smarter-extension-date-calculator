@@ -4,7 +4,7 @@ import unittest
 
 from date_calculator.tools import DateCalculator
 
-from smarter.apps.llmtool.extension.testing import call_tool
+from smarter.apps.backoffice.llmtool.extension.testing import call_tool
 
 
 def calculate(**arguments):
